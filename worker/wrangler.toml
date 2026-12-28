@@ -1,0 +1,8 @@
+name = "free-sub"
+main = "worker.js"
+workers_dev = true
+compatibility_date = "2025-06-01"
+account_id = ""
+# Secrets (set with `wrangler secret put`, never commit values):
+#   AES_KEY   - base64 AES-256 key (same as local .keys.json aes_key_b64)
+#   SUB_TOKEN - 32-char hex token (same as local .keys.json sub_token)
