@@ -1,6 +1,6 @@
 // free-sub worker: fetch encrypted subscription from jsDelivr, decrypt with
 // AES-256-GCM (env.AES_KEY), serve plaintext YAML only at /s/<env.SUB_TOKEN>.
-const ENC_URL = "https://cdn.jsdelivr.net/gh/Chinahyips/free-sub@main/sub.yaml.enc";
+const ENC_URL = "https://cdn.jsdelivr.net/gh/Chinahyips/free-sub@a4049a908475ad87a75b4272a66ff427d3d75e5d/sub.yaml.enc";
 
 function b64ToBytes(b64) {
   const bin = atob(b64);
